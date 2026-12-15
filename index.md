@@ -5,7 +5,7 @@ title: ""
 
 # Inigo Monreal Urcelay
 
-📍 Lausanne, CH  
+📍 Zürich, CH  
 📧 [inigo.monreal@bath.edu](mailto:inigo.monreal@bath.edu)  
 🔗 [LinkedIn](https://linkedin.com/in/inigo-monreal-urcelay)  
 💻 [GitHub](https://github.com/quijotengineer)
@@ -18,8 +18,13 @@ title: ""
 
 ## 💼 Experience
 
+### Technical Program Manager - Gemini Post-Training, Google DeepMind  
+*Jan 2026 – Present, Zürich, CH*  
+- TPM for Safety, Alignment and Model Behavior in Gemini post-training, working with teams of AI safety researchers  
+- Contributed to Frontier Safety mitigations
+
 ### Technical Program Manager - Data & AI, Expedia Group  
-*Apr 2022 – Present, Geneva, Switzerland*  
+*Apr 2022 – Aug 2025, Geneva, CH*  
 - Led Agile ML teams to productionise ML pipelines powering pricing tactics and ranking algorithms generating $1Bn+ annual Gross Profit  
 - Implemented MLOps and achieved 99.9% availability of pipelines scoring 350M records daily  
 - Defined product roadmaps, A/B tests and releases  
@@ -46,11 +51,18 @@ title: ""
 
 ---
 
+## 🧪 Projects
+
+- **[VueloBarato](https://vuelobarato.io)** – cheap-flight alert service: Flask, PostgreSQL, Stripe, multi-provider flight APIs with failover, Render CI/CD, operated with AI agents  
+- **LLM safety-classifier interpretability** – probes and sparse autoencoders on open Gemma models (in progress)
+
+---
+
 ## 🏆 Awards & Merits
 
 - 2022 Expedia Group Award  
 - Nova Talent Member  
-- 2019 Formula Student UK AI  
+- 2019 Formula Student UK AI (co-founder of an autonomous team)  
 - University of Bath Mechanical Engineering Group Prize  
 - Skills Training Award  
 - Oxford Royale Engineering Award  
